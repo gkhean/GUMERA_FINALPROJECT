@@ -1,5 +1,5 @@
 # GUMERA_FINALPROJECT
-# Maximum Power Transfer Theorem Simulator
+Maximum Power Transfer Theorem Simulator
 AI-Assistance Disclosure
 
 ChatGPT was used as an AI assistance tool during the development of this project.
@@ -12,29 +12,29 @@ ChatGPT was used as an AI assistance tool during the development of this project
 
 The final code was reviewed, tested, and understood to ensure that the implementation follows the required engineering formulas and OOP principles.
 
-## Formulas Used
+ Formulas Used
 
-**1. Load Current**
+1. Load Current
 
 I = Vth / (Rth + RL)
 
-**2. Load Voltage**
+2. Load Voltage
 
 VL = I × RL
 
-**3. Load Power**
+3. Load Power
 
 PL = I² × RL
 
-**4. Theoretical Maximum Power**
+4. Theoretical Maximum Power
 
 Pmax = Vth² / (4 × Rth)
 
-**5. Power Transfer Percentage**
+5. Power Transfer Percentage
 
 Power Transfer (%) = (PL / Pmax) × 100
 
-**6. Maximum Power Transfer Condition**
+6. Maximum Power Transfer Condition
 
 RL = Rth
 
